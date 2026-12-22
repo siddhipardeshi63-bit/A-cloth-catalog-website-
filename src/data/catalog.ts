@@ -513,7 +513,7 @@ export const SHOWROOMS: ShowroomItem[] = [
     image:
       'https://lh3.googleusercontent.com/aida/ALJJyrAe7YLfDSkTWmMNXihXTPsPQdCHDFz7yhWSzKboNMTYu7F1RA4yoJLfha3KHDA9eOrf9y8F5L3jA3PICkMKeFegqQo9BU_PNl9BDIJPiT2S50ll6LY28lOhZSr836-cY43kz_LUtfvgWcS3w-r1bZfxTUoHtFF7bjNwJwbOpVGTis5wL93lzDUWs6c1o05pJHNct-1F8OkwhaKt4QTQlEm2mummSm31P5sW85iSxoKdP_OIzKGSMQNw',
     alt: 'Maren Atelier Worli Sea Face flagship luxury apparel salon in Mumbai',
-    directionsUrl: 'https://maps.google.com/?q=Worli+Sea+Face+Mumbai',
+    directionsUrl: 'https://www.google.com/maps/search/?api=1&query=Worli+Sea+Face+Mumbai',
   },
   {
     id: 'kalaghoda',
@@ -527,7 +527,7 @@ export const SHOWROOMS: ShowroomItem[] = [
     image:
       'https://lh3.googleusercontent.com/aida/ALJJyrBtZZSWuYhZ4eI0sIAwQ_Wzsy4SiQY4XOn2FGV-5eW2i1I1A0A381Lq7DRXvQInt8ljrmRzyhnpe3atuGDS8mVIuwgjUGp9ZLE44k2_dBy5r3FMHpfM6n_hL9dcu1gB0VKuF68tiRfwmSt3GbByakifITKyvAgiNs2Vwq_APXrtd8ZTGPKsQPgqz_yb8FA2Z2q1IYTd4XfzzLs4vywE-y8DSJLie8rA5AonZdAqaRITWNXwiTnrz2PT6Sqg',
     alt: 'Maren Atelier Kala Ghoda heritage showroom and textile material library in Fort Mumbai',
-    directionsUrl: 'https://maps.google.com/?q=Kala+Ghoda+Mumbai',
+    directionsUrl: 'https://www.google.com/maps/search/?api=1&query=Kala+Ghoda+Mumbai',
   },
   {
     id: 'copenhagen',
@@ -536,7 +536,7 @@ export const SHOWROOMS: ShowroomItem[] = [
     selectValue: 'Copenhagen — Bredgade',
     badge: 'BY APPT',
     address: 'Bredgade 42, 1260 København · Outerwear & Knitwear',
-    directionsUrl: 'https://maps.google.com/?q=Bredgade+42+Copenhagen',
+    directionsUrl: 'https://www.google.com/maps/search/?api=1&query=Bredgade+42+Copenhagen',
     isInternational: true,
   },
   {
@@ -546,7 +546,7 @@ export const SHOWROOMS: ShowroomItem[] = [
     selectValue: 'Paris — Le Marais',
     badge: 'BY APPT',
     address: '19 Rue de Saintonge, 75003 Paris · Evening & Tailoring',
-    directionsUrl: 'https://maps.google.com/?q=Rue+de+Saintonge+Paris',
+    directionsUrl: 'https://www.google.com/maps/search/?api=1&query=Rue+de+Saintonge+Paris',
     isInternational: true,
   },
 ];

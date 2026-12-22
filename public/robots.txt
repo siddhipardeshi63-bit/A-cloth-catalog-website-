@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a-cloth-catalog-website-hiupjxdyq-siddhi-d43c.vercel.app/sitemap.xml
