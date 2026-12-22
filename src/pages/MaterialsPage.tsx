@@ -14,7 +14,7 @@ export const MaterialsPage: React.FC = () => {
       {/* Page Header */}
       <section className="max-w-7xl mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl md:pt-section pb-gutter-xl border-b border-light-outline-variant">
         <div className="flex flex-col gap-gutter-sm max-w-2xl">
-          <span className="font-label text-label-md uppercase text-light-on-surface-variant">
+          <span className="font-mono text-mono-sm uppercase tracking-[0.14em] text-light-tertiary">
             Craft &amp; Provenance
           </span>
           <h1 className="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface">
@@ -27,7 +27,7 @@ export const MaterialsPage: React.FC = () => {
             <a
               href="/lookbooks/architectural-weight"
               onClick={(e) => navigateToHref('/lookbooks/architectural-weight', e)}
-              className="text-light-on-surface underline underline-offset-4 hover:text-light-secondary transition-colors"
+              className="atelier-link"
             >
               AW ’26 lookbook stories
             </a>
@@ -47,13 +47,13 @@ export const MaterialsPage: React.FC = () => {
             return (
               <article
                 key={mat.id}
-                className="flex flex-col gap-gutter-md border border-light-outline-variant bg-light-surface p-gutter-lg"
+                className="group flex flex-col gap-gutter-md border border-light-outline-variant hover:border-light-tertiary bg-light-surface-bright p-gutter-lg transition-colors"
               >
-                <div className="aspect-[16/10] w-full overflow-hidden bg-light-surface-container-low">
+                <div className="aspect-[16/10] w-full overflow-hidden atelier-chamfer atelier-sheen bg-light-surface-container-low">
                   <SafeImage
                     src={mat.image}
                     alt={mat.alt}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover group-hover:scale-106 transition-transform duration-700 ease-image-crossfade"
                   />
                 </div>
                 <div className="flex items-baseline justify-between gap-gutter-md">

@@ -41,10 +41,10 @@ export const CollectionsPage: React.FC = () => {
       {/* Collections Index */}
       <section className="max-w-7xl mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-section border-b border-light-outline-variant">
         <div className="flex flex-col gap-gutter-xs mb-gutter-xl">
-          <span className="font-label text-label-sm uppercase text-light-on-surface-variant">
+          <span className="font-mono text-mono-sm uppercase tracking-[0.14em] text-light-tertiary">
             Seasonal &amp; Capsule Drops
           </span>
-          <h1 className="font-display text-display-md-mobile md:text-display-md text-light-on-surface">
+          <h1 className="font-display text-display-md-mobile md:text-display-lg text-light-on-surface">
             Collections Index
           </h1>
         </div>
@@ -64,11 +64,11 @@ export const CollectionsPage: React.FC = () => {
                     : 'border-light-outline-variant hover:border-light-primary'
                 }`}
               >
-                <div className="aspect-[16/10] w-full overflow-hidden bg-light-surface-container-low">
+                <div className="aspect-[16/10] w-full overflow-hidden atelier-chamfer atelier-sheen bg-light-surface-container-low">
                   <SafeImage
                     src={col.image}
                     alt={col.alt}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-crossfade"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-image-crossfade"
                   />
                 </div>
                 <div className="flex items-baseline justify-between gap-gutter-md w-full">
@@ -147,12 +147,14 @@ export const CollectionsPage: React.FC = () => {
                 onClick={(e) => navigateToHref(productHref, e)}
                 className="group flex flex-col gap-gutter-md text-left"
               >
-                <div className="aspect-[3/4] w-full overflow-hidden bg-light-surface-container-low">
-                  <SafeImage
-                    src={p.frontImg}
-                    alt={p.frontAlt}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-crossfade"
-                  />
+                <div className="atelier-arch-frame">
+                  <div className="aspect-[3/4] w-full overflow-hidden atelier-arch atelier-sheen bg-light-surface-container-low">
+                    <SafeImage
+                      src={p.frontImg}
+                      alt={p.frontAlt}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-image-crossfade"
+                    />
+                  </div>
                 </div>
                 <div className="flex flex-col gap-gutter-xs">
                   <h3 className="font-headline text-title-lg text-light-on-surface group-hover:underline underline-offset-4">

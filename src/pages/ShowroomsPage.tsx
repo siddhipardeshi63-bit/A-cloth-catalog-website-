@@ -48,7 +48,7 @@ export const ShowroomsPage: React.FC = () => {
       {/* Page Header */}
       <section className="max-w-7xl mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl md:pt-section pb-gutter-xl border-b border-light-outline-variant">
         <div className="flex flex-col gap-gutter-sm max-w-2xl">
-          <span className="font-label text-label-md uppercase text-light-on-surface-variant">
+          <span className="font-mono text-mono-sm uppercase tracking-[0.14em] text-light-tertiary">
             Private Appointments
           </span>
           <h1 className="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface">

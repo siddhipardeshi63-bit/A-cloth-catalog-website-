@@ -225,10 +225,10 @@ export const LookbooksPage: React.FC = () => {
   return (
     <>
       <section className="max-w-7xl mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-gutter-lg border-b border-light-outline-variant">
-        <span className="font-label text-label-sm uppercase text-light-on-surface-variant">
+        <span className="font-mono text-mono-sm uppercase tracking-[0.14em] text-light-tertiary">
           Editorial Monograph · AW ’26
         </span>
-        <h1 className="font-display text-display-md-mobile md:text-display-md text-light-on-surface mt-gutter-xs">
+        <h1 className="font-display text-display-md-mobile md:text-display-lg text-light-on-surface mt-gutter-xs">
           Lookbook Stories
         </h1>
         <p className="font-body text-body-md text-light-on-surface-variant max-w-2xl mt-gutter-sm">

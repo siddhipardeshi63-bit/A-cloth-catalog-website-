@@ -311,7 +311,7 @@ ${message || '—'}`;
       <section className="max-w-7xl mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-gutter-xl border-b border-light-outline-variant">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
           <div className="flex flex-col gap-gutter-xs max-w-xl">
-            <span className="font-mono text-mono-sm uppercase text-light-on-surface-variant">
+            <span className="font-mono text-mono-sm uppercase tracking-[0.14em] text-light-tertiary">
               Concierge Desk
             </span>
             <h1 className="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface">

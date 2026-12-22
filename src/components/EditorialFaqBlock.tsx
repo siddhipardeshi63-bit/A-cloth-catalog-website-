@@ -58,11 +58,14 @@ export const EditorialFaqBlock: React.FC<EditorialFaqBlockProps> = ({
           {items.map((item) => (
             <article
               key={`${id}-${item.code}`}
-              className="border border-light-outline-variant bg-light-surface p-gutter-lg flex flex-col gap-gutter-md"
+              className="group border border-light-outline-variant hover:border-light-tertiary bg-light-surface-bright p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change"
             >
-              <span className="font-mono text-mono-sm text-light-on-surface-variant">
-                {item.code}
-              </span>
+              <div className="flex items-center gap-gutter-sm">
+                <span className="font-mono text-mono-sm text-light-tertiary">
+                  {item.code}
+                </span>
+                <span className="h-px flex-1 bg-light-outline-variant group-hover:bg-light-tertiary/60 transition-colors" aria-hidden="true" />
+              </div>
               <h3 className="font-headline text-title-lg text-light-on-surface text-balance">
                 {item.question}
               </h3>
@@ -72,13 +75,13 @@ export const EditorialFaqBlock: React.FC<EditorialFaqBlockProps> = ({
               <a
                 href={item.linkHref}
                 onClick={(e) => navigateToHref(item.linkHref, e)}
-                className="mt-auto pt-gutter-sm border-t border-light-outline-variant inline-flex items-center justify-between gap-gutter-sm font-label text-label-sm uppercase text-light-on-surface hover:text-light-secondary transition-colors group"
+                className="mt-auto pt-gutter-sm border-t border-light-outline-variant inline-flex items-center justify-between gap-gutter-sm font-label text-label-sm uppercase text-light-on-surface hover:text-light-tertiary transition-colors"
               >
-                <span className="underline underline-offset-4">
+                <span className="underline decoration-light-tertiary/70 underline-offset-4">
                   {item.linkLabel}
                 </span>
                 <ArrowRight
-                  className="w-4 h-4 shrink-0 group-hover:translate-x-0.5 transition-transform"
+                  className="w-4 h-4 shrink-0 text-light-tertiary group-hover:translate-x-1 transition-transform"
                   strokeWidth={1.5}
                   aria-hidden="true"
                 />

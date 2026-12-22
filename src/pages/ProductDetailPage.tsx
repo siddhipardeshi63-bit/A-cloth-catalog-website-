@@ -84,19 +84,19 @@ Care: ${product.careNotes}`;
             <a
               href="/catalog"
               onClick={(e) => navigateToHref('/catalog', e)}
-              className="hover:text-light-on-surface underline underline-offset-4"
+              className="atelier-link"
             >
               All Catalog
             </a>
-            <span aria-hidden="true">/</span>
+            <span className="text-light-tertiary" aria-hidden="true">/</span>
             <a
               href={collectionHref}
               onClick={(e) => navigateToHref(collectionHref, e)}
-              className="hover:text-light-on-surface underline underline-offset-4"
+              className="atelier-link"
             >
               {product.collection}
             </a>
-            <span aria-hidden="true">/</span>
+            <span className="text-light-tertiary" aria-hidden="true">/</span>
             <span className="font-mono text-mono-sm text-light-on-surface">
               {product.sku}
             </span>
@@ -104,7 +104,7 @@ Care: ${product.careNotes}`;
           <a
             href="/catalog"
             onClick={(e) => navigateToHref('/catalog', e)}
-            className="font-label text-label-sm uppercase text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap shrink-0"
+            className="atelier-link font-label text-label-sm uppercase whitespace-nowrap shrink-0"
           >
             Back to Catalog
           </a>

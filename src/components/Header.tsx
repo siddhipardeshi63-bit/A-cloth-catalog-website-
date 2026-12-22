@@ -69,13 +69,13 @@ export const Header: React.FC = () => {
   const isShortlistPage = route.path === '/shortlist';
 
   return (
-    <header className="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
-      <div className="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+    <header className="sticky top-0 z-30 bg-light-surface/95 backdrop-blur-sm border-t-[3px] border-t-deep-forest border-b border-b-light-outline-variant">
+      <div className="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-[72px] flex items-center justify-between gap-gutter-lg">
         <a
           href="/"
           onClick={(e) => handleLinkClick('/', e)}
           aria-label="Maren Atelier Home"
-          className="font-headline text-headline-md tracking-tight text-light-on-surface whitespace-nowrap shrink-0"
+          className="font-headline text-[26px] tracking-[0.14em] text-deep-forest hover:text-light-tertiary transition-colors whitespace-nowrap shrink-0"
         >
           MAREN ATELIER
         </a>
@@ -90,9 +90,9 @@ export const Header: React.FC = () => {
                 title={item.title}
                 onClick={(e) => handleLinkClick(item.href, e)}
                 aria-current={isActive ? 'page' : undefined}
-                className={`font-label text-label-md uppercase whitespace-nowrap shrink-0 transition-colors duration-state-change ${
+                className={`atelier-nav-link font-label text-label-md uppercase whitespace-nowrap shrink-0 transition-colors duration-state-change ${
                   isActive
-                    ? 'text-light-on-surface underline underline-offset-8 decoration-1'
+                    ? 'text-light-tertiary'
                     : 'text-light-on-surface-variant hover:text-light-on-surface'
                 }`}
               >
