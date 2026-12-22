@@ -1,0 +1,669 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maren Atelier — Product Detail</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0fc7072b2e3dbef0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-off-white': '#FAF8F5',
+        'charcoal': '#1A1A1A',
+        'bronze-taupe': '#7A6A58',
+        'swatch-oat': '#DDD5C7',
+        'swatch-espresso': '#3B2F2F',
+        'swatch-slate': '#5B646D',
+        'swatch-olive': '#5C614B',
+        'swatch-noir': '#1A1A1A',
+        'light-primary': '#1A1A1A',
+        'light-on-primary': '#FAF8F5',
+        'light-primary-container': '#ECE7E0',
+        'light-on-primary-container': '#1A1A1A',
+        'light-secondary': '#5F5B56',
+        'light-on-secondary': '#FAF8F5',
+        'light-secondary-container': '#E8E3DC',
+        'light-on-secondary-container': '#2B2825',
+        'light-tertiary': '#7A6A58',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FAF8F5',
+        'light-on-background': '#1A1A1A',
+        'light-surface': '#FAF8F5',
+        'light-surface-dim': '#E8E3DC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F2ED',
+        'light-surface-container': '#EFEBE4',
+        'light-surface-container-high': '#E8E3DC',
+        'light-surface-container-highest': '#DFD9D0',
+        'light-on-surface': '#1A1A1A',
+        'light-on-surface-variant': '#5C5852',
+        'light-outline': '#8C867E',
+        'light-outline-variant': '#E6E1D8',
+        'light-inverse-surface': '#1A1A1A',
+        'light-inverse-on-surface': '#FAF8F5',
+        'light-scrim': '#1A1A1A',
+        'dark-primary': '#FAF8F5',
+        'dark-on-primary': '#1A1A1A',
+        'dark-primary-container': '#2C2A27',
+        'dark-on-primary-container': '#FAF8F5',
+        'dark-secondary': '#C9C3BA',
+        'dark-on-secondary': '#1A1A1A',
+        'dark-secondary-container': '#3A3733',
+        'dark-on-secondary-container': '#E8E3DC',
+        'dark-tertiary': '#B8A896',
+        'dark-on-tertiary': '#1A1A1A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#161514',
+        'dark-on-background': '#FAF8F5',
+        'dark-surface': '#161514',
+        'dark-surface-dim': '#121110',
+        'dark-surface-bright': '#2A2826',
+        'dark-surface-container-lowest': '#0F0E0D',
+        'dark-surface-container-low': '#1D1C1A',
+        'dark-surface-container': '#23211F',
+        'dark-surface-container-high': '#2E2B28',
+        'dark-surface-container-highest': '#3A3632',
+        'dark-on-surface': '#FAF8F5',
+        'dark-on-surface-variant': '#B5AFA6',
+        'dark-outline': '#7D776F',
+        'dark-outline-variant': '#3D3934',
+        'dark-inverse-surface': '#FAF8F5',
+        'dark-inverse-on-surface': '#1A1A1A',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.02em', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.015em', fontWeight: '400' }],
+        'display-md': ['44px', { lineHeight: '48px', letterSpacing: '-0.015em', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.005em', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.06em', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.08em', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.1em', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.04em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-crossfade': '350ms',
+        'drawer-enter': '320ms',
+        'drawer-exit': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-crossfade': '0ms',
+        'drawer-enter': '0ms',
+        'drawer-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-crossfade': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'drawer-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'drawer-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@300;400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col bg-light-surface text-light-on-surface">
+
+    <!-- Sticky Shared Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="../home/Home.html" class="font-headline text-headline-md tracking-tight text-light-on-surface whitespace-nowrap">
+          <span data-design-text-token="headline-md">MAREN ATELIER</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../seasonal-lookbook/SeasonalLookbook.html" class="font-label text-label-md uppercase text-light-on-surface underline underline-offset-8 decoration-1 transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Catalog</span>
+          </a>
+          <a href="../collections/Collections.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Collections</span>
+          </a>
+          <a href="../lookbooks/Lookbooks.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Lookbooks</span>
+          </a>
+          <a href="../materials/Materials.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Materials</span>
+          </a>
+          <a href="../showrooms/Showrooms.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Showrooms</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="open-search-btn" type="button" aria-label="Search catalog by name or SKU" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 border border-light-outline-variant hover:border-light-primary bg-light-surface text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">search</span>
+            <span class="font-label text-label-md uppercase hidden sm:inline" data-design-text-token="label-md">Search</span>
+          </button>
+          <button id="open-shortlist-btn" type="button" aria-label="Open Saved Shortlist" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2 border border-light-outline-variant hover:border-light-primary bg-light-surface text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bookmark</span>
+            <span class="font-label text-label-md uppercase hidden sm:inline" data-design-text-token="label-md">Shortlist</span>
+            <span id="shortlist-count-badge" class="font-mono text-mono-sm tabular-nums bg-light-primary text-light-on-primary px-1.5 py-0.5 rounded-full leading-none" data-design-text-token="mono-sm">2</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Breadcrumb -->
+      <div class="border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm font-label text-label-sm uppercase text-light-on-surface-variant">
+            <a href="../seasonal-lookbook/SeasonalLookbook.html" class="hover:text-light-on-surface underline underline-offset-4" data-design-text-token="label-sm">All Catalog</a>
+            <span aria-hidden="true">/</span>
+            <span id="pdp-breadcrumb-collection" data-design-text-token="label-sm">Outerwear</span>
+            <span aria-hidden="true">/</span>
+            <span id="pdp-breadcrumb-sku" class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">MRN-AW26-001</span>
+          </div>
+          <a href="../seasonal-lookbook/SeasonalLookbook.html" class="font-label text-label-sm uppercase text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-sm">Back to Catalog</a>
+        </div>
+      </div>
+
+      <!-- Product Main Section -->
+      <section id="pdp-main-section" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl md:py-section border-b border-light-outline-variant">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Left: Gallery (7 cols) -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container-low border border-light-outline-variant">
+              <img id="pdp-main-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBiF-FIiTmDOeAG-elzAISx446mvjxEClzbygnyXYdaP_gfAkFkzWzOooKvbuKbtNhjODlRGp4HKJe9uDta-k-30aHLPPSz-ELCLjeUMAWLzZsv2eBDBizsiO2wyF1rbKxIpWjndXCz7SS3uStOaflvVnyGtcxiFdb3zhzWTZijcNWH1KujOG_h9IzAQCFR0r6__7w__7c1ShrscauhwRnaUF4MNdgOaXLRj0ABiCZpl6w2LySLNbbaTmkmDg" alt="Double-Faced Wool Coat" class="w-full h-full object-cover" data-stitch-original-src="17ed4584b53fa8d0===../../images/garment_coat_front.jpg">
+            </div>
+            <div id="pdp-thumbs" class="grid grid-cols-2 gap-gutter-md">
+              <button type="button" data-thumb-idx="0" class="aspect-[4/3] overflow-hidden bg-light-surface-container-low border border-light-primary">
+                <img id="pdp-thumb-0" src="https://lh3.googleusercontent.com/aida/ALJJyrBiF-FIiTmDOeAG-elzAISx446mvjxEClzbygnyXYdaP_gfAkFkzWzOooKvbuKbtNhjODlRGp4HKJe9uDta-k-30aHLPPSz-ELCLjeUMAWLzZsv2eBDBizsiO2wyF1rbKxIpWjndXCz7SS3uStOaflvVnyGtcxiFdb3zhzWTZijcNWH1KujOG_h9IzAQCFR0r6__7w__7c1ShrscauhwRnaUF4MNdgOaXLRj0ABiCZpl6w2LySLNbbaTmkmDg" alt="Front view" class="w-full h-full object-cover" data-stitch-original-src="17ed4584b53fa8d0===../../images/garment_coat_front.jpg">
+              </button>
+              <button type="button" data-thumb-idx="1" class="aspect-[4/3] overflow-hidden bg-light-surface-container-low border border-light-outline-variant opacity-75 hover:opacity-100">
+                <img id="pdp-thumb-1" src="https://lh3.googleusercontent.com/aida/ALJJyrCzg3ptbZV-wkCoX1x-UjGHVDGqoK4jvBcwCGcM_bsNx36bZoeyllaBQd82Ctnl3lVnyIuB9u_06BLgaE6jHKKByFdMzdZR0NeaVFocKd-rlTnC0TANxHjo_sjvb6gHNtiC0aReJaNaMpbQNXIROFkv6MkmCQc4TY0tMhRItKRaRIWVsbR7leECCH0CiRMIhW3HHxpmv0WLCt8Eg7F1mZSjggFa-znDm-yWnkO5WDAUOSIliVYSnFSjdn4" alt="Alternate view" class="w-full h-full object-cover" data-stitch-original-src="fbe1969bc888c1af===../../images/garment_coat_alt.jpg">
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Specifications & Actions (5 cols) -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg lg:sticky lg:top-24">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-md">
+                <span id="pdp-meta" class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Outerwear · Virgin Wool · Atelier</span>
+                <span id="pdp-sku" class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">MRN-AW26-001</span>
+              </div>
+              <h1 id="pdp-title" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface" data-design-text-token="display-md">Double-Faced Wool Coat</h1>
+              <p id="pdp-desc" class="font-body text-body-lg text-light-on-surface-variant text-pretty pt-gutter-xs" data-design-text-token="body-lg">
+                Hand-finished unlined overcoat cut from Italian double-faced virgin wool with architectural dropped shoulders and horn buttons.
+              </p>
+            </div>
+
+            <!-- Swatch Selector -->
+            <div class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Selected Finish</span>
+                <span id="pdp-selected-finish" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Oat</span>
+              </div>
+              <div id="pdp-swatches" class="flex items-center gap-gutter-md"></div>
+            </div>
+
+            <!-- Primary Actions -->
+            <div class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+              <button id="pdp-shortlist-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 border border-light-primary hover:bg-light-secondary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bookmark_border</span>
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Save to Shortlist</span>
+              </button>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <a id="pdp-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm bg-transparent text-light-on-surface px-gutter-md py-3 border border-light-primary hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat_bubble_outline</span>
+                  <span class="font-label text-label-md uppercase" data-design-text-token="label-md">Ask on WhatsApp</span>
+                </a>
+                <button id="pdp-specsheet-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm bg-transparent text-light-on-surface px-gutter-md py-3 border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+                  <span class="font-label text-label-md uppercase" data-design-text-token="label-md">Spec Sheet</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Material & Care Specs -->
+            <div class="flex flex-col gap-gutter-md border-t border-light-outline-variant pt-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Composition &amp; Provenance</span>
+                <p id="pdp-fabric-specs" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md"></p>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Care Instructions</span>
+                <p id="pdp-care-notes" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md"></p>
+              </div>
+            </div>
+
+            <!-- Sizing & Dimensions Chart -->
+            <div class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Garment Dimensions (CM)</span>
+              <div class="overflow-x-auto border border-light-outline-variant">
+                <table class="w-full text-left border-collapse">
+                  <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <tr>
+                      <th class="px-gutter-md py-2 font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Size</th>
+                      <th class="px-gutter-md py-2 font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Chest</th>
+                      <th class="px-gutter-md py-2 font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Shoulder</th>
+                      <th class="px-gutter-md py-2 font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Length</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-light-outline-variant font-mono text-mono-sm text-light-on-surface">
+                    <tr>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">XS / 34</td>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">108</td>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">46</td>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">118</td>
+                    </tr>
+                    <tr>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">S / 36</td>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">112</td>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">48</td>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">120</td>
+                    </tr>
+                    <tr>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">M / 38</td>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">118</td>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">50</td>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">122</td>
+                    </tr>
+                    <tr>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">L / 40</td>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">124</td>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">52</td>
+                      <td class="px-gutter-md py-2" data-design-text-token="mono-sm">124</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Paired With Row -->
+      <section class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section">
+        <div class="flex items-baseline justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Styled Together</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Paired With</h2>
+          </div>
+          <a href="../lookbooks/Lookbooks.html" class="font-label text-label-md uppercase text-light-on-surface underline underline-offset-4" data-design-text-token="label-md">View Lookbook Stories</a>
+        </div>
+        <div id="pdp-paired-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl"></div>
+      </section>
+    </main>
+
+    <!-- Minimal Shared Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-start">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Maren Atelier</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Private showroom appointments &amp; seasonal lookbook archive.
+          </span>
+        </div>
+        <div class="flex flex-wrap gap-x-gutter-xl gap-y-gutter-sm">
+          <a href="../collections/Collections.html?slug=aw26" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">AW ’26 Archive</a>
+          <a href="../collections/Collections.html?slug=tailoring" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Tailoring</a>
+          <a href="../showrooms/Showrooms.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Book Viewing</a>
+        </div>
+        <div class="flex flex-wrap md:justify-end gap-x-gutter-xl gap-y-gutter-sm">
+          <a href="https://wa.me/?text=Hello%20Maren%20Atelier%2C%20I%20would%20like%20to%20inquire%20about%20the%20AW26%20collection." target="_blank" rel="noopener noreferrer" class="font-label text-label-md uppercase text-light-on-surface underline underline-offset-4" data-design-text-token="label-md">WhatsApp Sales</a>
+          <a href="../lookbooks/Lookbooks.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Season Dossier</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Backdrop -->
+  <div id="drawer-backdrop" hidden class="fixed inset-0 z-40 bg-light-scrim/40"></div>
+
+  <!-- Spec Sheet Preview Modal -->
+  <div id="spec-modal" hidden role="dialog" aria-modal="true" aria-labelledby="spec-modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-lg pointer-events-none">
+    <div class="bg-light-surface border border-light-primary max-w-lg w-full p-gutter-xl flex flex-col gap-gutter-md pointer-events-auto">
+      <div class="flex items-start justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+        <div>
+          <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Atelier Spec Sheet</span>
+          <h2 id="spec-modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md"></h2>
+        </div>
+        <button id="close-spec-modal" type="button" aria-label="Close spec sheet" class="text-light-on-surface hover:text-light-secondary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <pre id="spec-modal-body" class="font-mono text-mono-sm text-light-on-surface bg-light-surface-container-low p-gutter-md border border-light-outline-variant whitespace-pre-wrap"></pre>
+      <div class="flex items-center justify-between gap-gutter-md">
+        <span id="spec-copy-status" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Ready to copy for showroom reference.</span>
+        <button id="copy-spec-btn" type="button" class="bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-label text-label-md uppercase" data-design-text-token="label-md">Copy Specs</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Search Modal -->
+  <div id="search-modal" hidden role="dialog" aria-modal="true" aria-label="Search Catalog" class="fixed inset-x-0 top-16 z-50 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-4xl mx-auto px-gutter-lg py-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-gutter-md border-b border-light-primary pb-gutter-sm">
+        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">search</span>
+        <input id="quick-search-input" type="text" placeholder="Search by garment name or SKU (e.g. MRN-AW26-001, Linen)..." class="flex-1 bg-transparent border-0 p-0 font-body text-body-lg text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+        <button id="close-search-btn" type="button" aria-label="Close search" class="font-label text-label-sm uppercase text-light-on-surface-variant hover:text-light-on-surface">
+          <span data-design-text-token="label-sm">Close</span>
+        </button>
+      </div>
+      <div id="quick-search-results" class="divide-y divide-light-outline-variant max-h-72 overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <!-- Saved Shortlist Slide-Over Drawer -->
+  <aside id="shortlist-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="shortlist-drawer-title" class="fixed inset-y-0 right-0 z-50 w-full max-w-md bg-light-surface text-light-on-surface border-l border-light-outline-variant flex flex-col">
+    <header class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+      <div class="flex items-baseline gap-gutter-sm">
+        <h2 id="shortlist-drawer-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Saved Shortlist</h2>
+        <span id="shortlist-drawer-count" class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">(2)</span>
+      </div>
+      <button id="close-shortlist-drawer" type="button" aria-label="Close saved shortlist" class="inline-flex items-center justify-center w-9 h-9 text-light-on-surface hover:text-light-secondary">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div id="shortlist-items-container" class="flex-1 overflow-y-auto px-gutter-lg divide-y divide-light-outline-variant"></div>
+    <div id="shortlist-feedback" hidden class="px-gutter-lg py-gutter-sm bg-light-surface-container text-light-on-surface border-t border-light-outline-variant">
+      <p id="shortlist-feedback-text" class="font-body text-body-md" data-design-text-token="body-md"></p>
+    </div>
+    <footer class="p-gutter-lg border-t border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-sm">
+      <button id="copy-share-link-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-transparent text-light-on-surface px-gutter-lg py-3 border border-light-primary hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">link</span>
+        <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Copy Share Link</span>
+      </button>
+      <a href="../shortlist/Shortlist.html" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 border border-light-primary hover:bg-light-secondary">
+        <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Open Full Shortlist &amp; Send</span>
+      </a>
+    </footer>
+  </aside>
+
+  <script data-stitch-original-script="17ed4584b53fa8d0===../../images/garment_coat_front.jpg|||fbe1969bc888c1af===../../images/garment_coat_alt.jpg|||c6f515ac6cd29170===../../images/garment_blazer_front.jpg|||2abaf71acb689948===../../images/garment_blazer_alt.jpg|||45205d92dd2e8fc2===../../images/garment_knit_front.jpg|||746b485134b413ae===../../images/garment_knit_alt.jpg|||e35147a9de27c080===../../images/garment_silk_front.jpg|||9ea1e40630b12bcd===../../images/garment_silk_alt.jpg|||29bd9b9ca5593d0f===../../images/garment_trouser_front.jpg|||c18666134e033209===../../images/garment_trouser_alt.jpg">
+    (function () {
+      const PRODUCTS = [
+        { id: 'mrn-001', sku: 'MRN-AW26-001', name: 'Double-Faced Wool Coat', collection: 'Outerwear', fabric: 'Virgin Wool', occasion: 'Atelier', frontImg: 'https://lh3.googleusercontent.com/aida/ALJJyrBiF-FIiTmDOeAG-elzAISx446mvjxEClzbygnyXYdaP_gfAkFkzWzOooKvbuKbtNhjODlRGp4HKJe9uDta-k-30aHLPPSz-ELCLjeUMAWLzZsv2eBDBizsiO2wyF1rbKxIpWjndXCz7SS3uStOaflvVnyGtcxiFdb3zhzWTZijcNWH1KujOG_h9IzAQCFR0r6__7w__7c1ShrscauhwRnaUF4MNdgOaXLRj0ABiCZpl6w2LySLNbbaTmkmDg', altImg: 'https://lh3.googleusercontent.com/aida/ALJJyrCzg3ptbZV-wkCoX1x-UjGHVDGqoK4jvBcwCGcM_bsNx36bZoeyllaBQd82Ctnl3lVnyIuB9u_06BLgaE6jHKKByFdMzdZR0NeaVFocKd-rlTnC0TANxHjo_sjvb6gHNtiC0aReJaNaMpbQNXIROFkv6MkmCQc4TY0tMhRItKRaRIWVsbR7leECCH0CiRMIhW3HHxpmv0WLCt8Eg7F1mZSjggFa-znDm-yWnkO5WDAUOSIliVYSnFSjdn4', swatches: [{ name: 'Oat', tokenClass: 'bg-swatch-oat' }, { name: 'Espresso', tokenClass: 'bg-swatch-espresso' }, { name: 'Noir', tokenClass: 'bg-swatch-noir' }], description: 'Hand-finished unlined overcoat cut from Italian double-faced virgin wool with architectural dropped shoulders.', fabricSpecs: '100% Virgin Wool (620 gsm) · Woven in Biella, Italy', careNotes: 'Dry clean only with mild hydrocarbon solvent. Steam lightly on reverse.', pairedWith: ['mrn-002', 'mrn-006', 'mrn-003'] },
+        { id: 'mrn-002', sku: 'MRN-AW26-014', name: 'Unlined Belgian Linen Blazer', collection: 'Tailoring', fabric: 'Belgian Linen', occasion: 'Atelier', frontImg: 'https://lh3.googleusercontent.com/aida/ALJJyrBP6KYR20hMQy9icN_hUa2jATgMNgfjWv9UQeU8CwHTcli4uVSsWfmHs72yvKMsT5AA2mLxQOjUDjdvYAgWpn7Mu6c-W_bePJ4bt5Od95_fiZWdzSVuyXppo7mhU1guojS4nG-XudU5OzzaKNFK6MyRicp9ydq7YCXMRatg3AqOPkQVSX4LlDRJH2O3Uwn5SOIAIbYkhEWIuqAEICVOXxSpVO-Zwh2bmshr2eS1yfov9o6tGBWbClHKZYDwoYQ', altImg: 'https://lh3.googleusercontent.com/aida/ALJJyrDfV0zQbTB35pu46nmZRTdLJxOpzk0fNiWhyUWUh1lR2_x2aHgVGr5HYErtLCnmxJlp0dKW8dh1nP1WJrnoj4qzYLkQKOw6DIvJcw4hevYVxcaOSIUbN8kdJT2fV--VnpvEbGYhDsT13TfIdyoLsr2lJgSV9bxt41zSfsannRXTaxgYkI_XHS-L4emiWz5PA_i4r16J0MnLBTf1mM4HagLBI5AicLLaUJcYcg95V65v6v0o_uKl3y2mh77HIw', swatches: [{ name: 'Espresso', tokenClass: 'bg-swatch-espresso' }, { name: 'Oat', tokenClass: 'bg-swatch-oat' }, { name: 'Slate', tokenClass: 'bg-swatch-slate' }], description: 'Single-breasted architectural blazer tailored from heavyweight washed Belgian flax with corozo buttons.', fabricSpecs: '100% Belgian Flax Linen (340 gsm) · Corozo buttons', careNotes: 'Steam lightly on reverse while damp; hang on wide cedar hanger.', pairedWith: ['mrn-006', 'mrn-001', 'mrn-003'] },
+        { id: 'mrn-003', sku: 'MRN-AW26-022', name: 'Ribbed Merino Turtleneck', collection: 'Knitwear', fabric: 'Merino', occasion: 'Everyday', frontImg: 'https://lh3.googleusercontent.com/aida/ALJJyrBI9xQG0XttUNP2fJ6lF8s5GmhGbhPxs91WYqP71DzLjwlcbMWLw7HfBY2Lo-iytE2rT1MmeUs0vavWE2hBQ-QyLKcJe8fakp6P_t1KKBR1u8I1PLjilKV-KrvlEl7kU94S5H3lYnNl2kIiTq8MkRk04U-BA_aEAKArhXwqmy79nglWZESVKfx4FC63AUgdnqsSy43zkF4WsJliMcRaEuTRj3SfW0XMedWeFqipYtVSgb_gU3BE6oo8vRI2', altImg: 'https://lh3.googleusercontent.com/aida/ALJJyrDj6oCeUKNtH8-YR_UJbfL8XevJoIHPdK0sgE9UEdxwjRVlTlsx4VPXD9dFKhw1AO4YPlri6bXzbIcHEJS8ks_Qsai2etUOkYiQdV6musJMuw1Tyqdfm_R6RHDG-ckMT3MVT5e-2Mk0BxLClRJRPNgRN2NF454m8yJK6Sf8MThO5wApXQ5TZVexiNTSwP9VM5edVzymwSSdDn3NfW5X0mKlZyLNML9VSXdKF5H3jrkUC5paDOyNhrWvCA', swatches: [{ name: 'Olive', tokenClass: 'bg-swatch-olive' }, { name: 'Oat', tokenClass: 'bg-swatch-oat' }, { name: 'Noir', tokenClass: 'bg-swatch-noir' }], description: 'Sculptural 5-gauge fisherman-rib turtleneck knitted from superfine extrafine merino.', fabricSpecs: '100% Extrafine Merino Wool (19.5 micron) · 5-gauge knit', careNotes: 'Hand wash cold; reshape and dry flat on a cotton towel.', pairedWith: ['mrn-006', 'mrn-001', 'mrn-002'] },
+        { id: 'mrn-005', sku: 'MRN-AW26-031', name: 'Bias-Cut Mulberry Silk Slip', collection: 'Evening', fabric: 'Mulberry Silk', occasion: 'Evening', frontImg: 'https://lh3.googleusercontent.com/aida/ALJJyrBkBIS407hzsaAcprParno8YR-kCdoeK5gQ5UoWLMKdRfi9G5eYC5KtU6Y4iKh9R-gsLxd7c4CK8quF9Gwkp0_y5sWenRf5AL0KuChIBVhtS98S6rO6SPjA4gDWQ-pnmes2c8zCqrviOdSE6XHLr8s0TOqjzRzewdkH8IfGu32BB6_XP_Xrg-FiiBoxONYa42zmG7HZtzvjD5c0NwcDVEJg-sybYEvtstAgJ1kYnEPz8_DhaYDEDk7Rpvlz3w', altImg: 'https://lh3.googleusercontent.com/aida/ALJJyrAm5bYTRnVkzNOxZ3XISgC_dOpsl4y6-BFisSyq1zlabqv7XyAYJgXEP2l-mm5z8mNqYRIaWYAhseahUMqb-xftd96QwzQlRqqHRtZnWXV9TpEzHDGRZrcv6dABBAD5yokT2hfLVbKK6xvblW2nGKhAS_x4WLC65WLDcjf6PAtp9g0tcbxFRwyt5ZLWdEmqxkJOaO1m9-KrbRD3MaRHZcD4-n1YiRif29BZTiutPEYl4xiw8a_8G2ySijM', swatches: [{ name: 'Noir', tokenClass: 'bg-swatch-noir' }, { name: 'Oat', tokenClass: 'bg-swatch-oat' }, { name: 'Slate', tokenClass: 'bg-swatch-slate' }], description: 'Fluid ankle-length column dress cut on the true 45-degree bias with French seams.', fabricSpecs: '100% 30-Momme Mulberry Silk · Woven in Como, Italy', careNotes: 'Green dry clean recommended. Never wring or tumble dry.', pairedWith: ['mrn-001', 'mrn-002', 'mrn-006'] },
+        { id: 'mrn-006', sku: 'MRN-AW26-019', name: 'Pleated Wool-Silk Trouser', collection: 'Tailoring', fabric: 'Virgin Wool', occasion: 'Everyday', frontImg: 'https://lh3.googleusercontent.com/aida/ALJJyrBFj9d9t_9_HI3rIOY3y7GXSPdVoJ5YuR1-cav_fZnb4avq6IyabPsAQsEChljvhpbJztl0Ri3TGxLpq3UkN5iI1Sjnz3hOSiHXmYyIz5xiw7EoVHNNYAfaSKNBmAZfx14ThX-3iHvSLphdQ0AtpTi0NVYZxkFMzU6HAj5qEx0SXNjMXOP8F8PsS5veJb5E1Nm8Xsv56lNI_gPHba47Y2Kx1HR83OtwGHMtOw7lYbkKd_CIH_XMNS4m4PxiaSCppg', altImg: 'https://lh3.googleusercontent.com/aida/ALJJyrBwQUOt4ZQ8njIYnKziQm7rWxLHdLHCZrznlAMfsohjfOaTp8vfgQHCFZjuUJCLKumnvWwCGIbzsteKS2WgM8KaP9INSeRokoG4zfMT1CoN6M19Xu39OR63vS62GZq2Z7y49flOn-8zeTKlfYNJNhRFprE8r6odL0qg_V-NCvwarKxi18ukHOHYKeUZuKkiQw7wpxc9e31xynzKX_JY6c4eLBYp9HO4ddt0L6FpT08kwdQ_dp--KLQ0re8qKA', swatches: [{ name: 'Slate', tokenClass: 'bg-swatch-slate' }, { name: 'Noir', tokenClass: 'bg-swatch-noir' }, { name: 'Espresso', tokenClass: 'bg-swatch-espresso' }], description: 'High-waisted wide-leg trouser with deep double front pleats and horn waist tab.', fabricSpecs: '78% Virgin Wool, 22% Mulberry Silk (290 gsm)', careNotes: 'Dry clean only; press along center crease with damp cloth.', pairedWith: ['mrn-002', 'mrn-003', 'mrn-001'] }
+      ];
+
+      const state = {
+        shortlist: ['mrn-001', 'mrn-005'],
+        selectedSwatches: { 'mrn-001': 'Oat', 'mrn-002': 'Espresso', 'mrn-003': 'Olive', 'mrn-005': 'Noir', 'mrn-006': 'Slate' }
+      };
+
+      try {
+        const raw = localStorage.getItem('maren_lookbook_state_v1');
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed.shortlist)) state.shortlist = parsed.shortlist;
+          if (parsed.selectedSwatches) Object.assign(state.selectedSwatches, parsed.selectedSwatches);
+        }
+      } catch (e) {}
+
+      function saveState() {
+        try {
+          localStorage.setItem('maren_lookbook_state_v1', JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const skuParam = params.get('sku');
+      const product = PRODUCTS.find(p => p.sku === skuParam || p.id === skuParam) || PRODUCTS[0];
+
+      const backdrop = document.getElementById('drawer-backdrop');
+      const shortlistDrawer = document.getElementById('shortlist-drawer');
+      const searchModal = document.getElementById('search-modal');
+      const specModal = document.getElementById('spec-modal');
+
+      function updateBadges() {
+        document.getElementById('shortlist-count-badge').textContent = String(state.shortlist.length);
+        document.getElementById('shortlist-drawer-count').textContent = `(${state.shortlist.length})`;
+      }
+
+      function closeAll() {
+        shortlistDrawer.hidden = true;
+        searchModal.hidden = true;
+        specModal.hidden = true;
+        backdrop.hidden = true;
+      }
+
+      function renderProduct() {
+        document.title = `Maren Atelier — ${product.name} (${product.sku})`;
+        document.getElementById('pdp-breadcrumb-collection').textContent = product.collection;
+        document.getElementById('pdp-breadcrumb-sku').textContent = product.sku;
+        document.getElementById('pdp-meta').textContent = `${product.collection} · ${product.fabric} · ${product.occasion}`;
+        document.getElementById('pdp-sku').textContent = product.sku;
+        document.getElementById('pdp-title').textContent = product.name;
+        document.getElementById('pdp-desc').textContent = product.description;
+        document.getElementById('pdp-fabric-specs').textContent = product.fabricSpecs;
+        document.getElementById('pdp-care-notes').textContent = product.careNotes;
+        document.getElementById('pdp-main-img').src = product.frontImg;
+        document.getElementById('pdp-main-img').alt = product.name;
+        document.getElementById('pdp-thumb-0').src = product.frontImg;
+        document.getElementById('pdp-thumb-1').src = product.altImg;
+
+        renderSwatches();
+        updateShortlistBtn();
+        renderPaired();
+      }
+
+      function renderSwatches() {
+        const active = state.selectedSwatches[product.id] || product.swatches[0].name;
+        document.getElementById('pdp-selected-finish').textContent = active;
+        document.getElementById('pdp-swatches').innerHTML = product.swatches.map(s => `
+          <button type="button" data-pdp-swatch="${s.name}" aria-label="Select ${s.name}" class="w-7 h-7 rounded-full ${s.tokenClass} border border-light-outline ${s.name === active ? 'ring-2 ring-offset-2 ring-light-primary' : 'opacity-75 hover:opacity-100'}"></button>
+        `).join('');
+        const msg = encodeURIComponent(`Hello Maren Atelier, I would like to inquire about ${product.name} (${product.sku}) in ${active}.`);
+        document.getElementById('pdp-whatsapp-btn').href = `https://wa.me/?text=${msg}`;
+      }
+
+      function updateShortlistBtn() {
+        const saved = state.shortlist.includes(product.id);
+        document.getElementById('pdp-shortlist-btn').innerHTML = `
+          <span class="material-symbols-outlined text-[18px]" ${saved ? 'style="font-variation-settings: \'FILL\' 1;"' : ''} aria-hidden="true">${saved ? 'bookmark' : 'bookmark_border'}</span>
+          <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">${saved ? 'Saved in Shortlist' : 'Save to Shortlist'}</span>
+        `;
+      }
+
+      function renderPaired() {
+        const paired = product.pairedWith.map(id => PRODUCTS.find(x => x.id === id)).filter(Boolean);
+        document.getElementById('pdp-paired-grid').innerHTML = paired.map(p => `
+          <a href="../product-detail/ProductDetail.html?sku=${encodeURIComponent(p.sku)}" class="group flex flex-col gap-gutter-sm">
+            <div class="aspect-[3/4] overflow-hidden bg-light-surface-container-low">
+              <img src="${p.frontImg}" alt="${p.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-crossfade" />
+            </div>
+            <div class="flex items-baseline justify-between gap-gutter-md">
+              <span class="font-headline text-title-lg text-light-on-surface group-hover:underline underline-offset-4" data-design-text-token="title-lg">${p.name}</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">${p.sku}</span>
+            </div>
+          </a>
+        `).join('');
+      }
+
+      document.getElementById('pdp-thumbs').addEventListener('click', e => {
+        const btn = e.target.closest('[data-thumb-idx]');
+        if (!btn) return;
+        const idx = btn.getAttribute('data-thumb-idx');
+        document.getElementById('pdp-main-img').src = idx === '0' ? product.frontImg : product.altImg;
+        document.querySelectorAll('[data-thumb-idx]').forEach(el => {
+          const isMatch = el.getAttribute('data-thumb-idx') === idx;
+          el.classList.toggle('border-light-primary', isMatch);
+          el.classList.toggle('border-light-outline-variant', !isMatch);
+          el.classList.toggle('opacity-75', !isMatch);
+        });
+      });
+
+      document.getElementById('pdp-swatches').addEventListener('click', e => {
+        const btn = e.target.closest('[data-pdp-swatch]');
+        if (!btn) return;
+        state.selectedSwatches[product.id] = btn.getAttribute('data-pdp-swatch');
+        saveState();
+        renderSwatches();
+      });
+
+      document.getElementById('pdp-shortlist-btn').addEventListener('click', () => {
+        const idx = state.shortlist.indexOf(product.id);
+        if (idx === -1) state.shortlist.push(product.id);
+        else state.shortlist.splice(idx, 1);
+        saveState();
+        updateBadges();
+        updateShortlistBtn();
+      });
+
+      document.getElementById('pdp-specsheet-btn').addEventListener('click', () => {
+        const active = state.selectedSwatches[product.id] || product.swatches[0].name;
+        document.getElementById('spec-modal-title').textContent = `${product.name} (${product.sku})`;
+        document.getElementById('spec-modal-body').textContent =
+`MAREN ATELIER — SPECIFICATION SHEET
+SKU: ${product.sku}
+Garment: ${product.name}
+Collection: ${product.collection}
+Selected Finish: ${active}
+Available Finishes: ${product.swatches.map(s => s.name).join(', ')}
+Composition: ${product.fabricSpecs}
+Care: ${product.careNotes}`;
+        closeAll();
+        backdrop.hidden = false;
+        specModal.hidden = false;
+      });
+
+      document.getElementById('copy-spec-btn').addEventListener('click', () => {
+        const txt = document.getElementById('spec-modal-body').textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).catch(() => {});
+        document.getElementById('spec-copy-status').textContent = 'Specifications copied to clipboard.';
+      });
+
+      function renderShortlist() {
+        const container = document.getElementById('shortlist-items-container');
+        if (state.shortlist.length === 0) {
+          container.innerHTML = `<p class="py-section text-center font-body text-body-md text-light-on-surface-variant">Your shortlist is empty.</p>`;
+          return;
+        }
+        container.innerHTML = state.shortlist.map(id => {
+          const p = PRODUCTS.find(x => x.id === id);
+          if (!p) return '';
+          const sw = state.selectedSwatches[p.id] || p.swatches[0].name;
+          return `
+            <article class="flex items-center justify-between gap-gutter-md py-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <img src="${p.frontImg}" alt="${p.name}" class="w-14 h-18 object-cover bg-light-surface-container-low" />
+                <div class="flex flex-col">
+                  <span class="font-headline text-title-lg text-light-on-surface">${p.name}</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">${p.sku} · ${sw}</span>
+                </div>
+              </div>
+              <button type="button" data-remove-id="${p.id}" class="font-label text-label-sm uppercase text-light-on-surface-variant hover:text-light-on-surface underline">Remove</button>
+            </article>
+          `;
+        }).join('');
+      }
+
+      document.getElementById('open-shortlist-btn').addEventListener('click', () => {
+        renderShortlist();
+        closeAll();
+        backdrop.hidden = false;
+        shortlistDrawer.hidden = false;
+      });
+      document.getElementById('shortlist-items-container').addEventListener('click', e => {
+        const btn = e.target.closest('[data-remove-id]');
+        if (!btn) return;
+        state.shortlist = state.shortlist.filter(x => x !== btn.getAttribute('data-remove-id'));
+        saveState();
+        updateBadges();
+        updateShortlistBtn();
+        renderShortlist();
+      });
+      document.getElementById('copy-share-link-btn').addEventListener('click', () => {
+        const skus = state.shortlist.map(id => {
+          const p = PRODUCTS.find(x => x.id === id);
+          return p ? `${p.sku}:${state.selectedSwatches[p.id] || p.swatches[0].name}` : '';
+        }).filter(Boolean).join(',');
+        const url = `${window.location.origin}/shortlist?items=${encodeURIComponent(skus)}`;
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).catch(() => {});
+        document.getElementById('shortlist-feedback-text').textContent = 'Shareable shortlist link copied.';
+        document.getElementById('shortlist-feedback').hidden = false;
+      });
+
+      const searchInput = document.getElementById('quick-search-input');
+      const searchResults = document.getElementById('quick-search-results');
+      function renderSearch(q) {
+        const term = q.trim().toLowerCase();
+        const matches = PRODUCTS.filter(p => !term || p.name.toLowerCase().includes(term) || p.sku.toLowerCase().includes(term));
+        searchResults.innerHTML = matches.map(p => `
+          <a href="../product-detail/ProductDetail.html?sku=${encodeURIComponent(p.sku)}" class="flex items-center justify-between py-gutter-sm hover:bg-light-surface-container-low px-gutter-sm">
+            <span class="font-headline text-title-lg text-light-on-surface">${p.name}</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">${p.sku}</span>
+          </a>
+        `).join('');
+      }
+      document.getElementById('open-search-btn').addEventListener('click', () => {
+        closeAll();
+        backdrop.hidden = false;
+        searchModal.hidden = false;
+        renderSearch('');
+        searchInput.focus();
+      });
+      searchInput.addEventListener('input', e => renderSearch(e.target.value));
+
+      document.getElementById('close-shortlist-drawer').addEventListener('click', closeAll);
+      document.getElementById('close-search-btn').addEventListener('click', closeAll);
+      document.getElementById('close-spec-modal').addEventListener('click', closeAll);
+      backdrop.addEventListener('click', closeAll);
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
+
+      renderProduct();
+      updateBadges();
+    })();
+  </script>
+
+
+</body></html>

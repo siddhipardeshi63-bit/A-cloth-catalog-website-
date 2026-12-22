@@ -1,0 +1,6 @@
+{
+  "name": "Maren Atelier",
+  "description": "Autumn / Winter '26 editorial lookbook, garment catalog, materials library, saved shortlist, and private showroom viewing requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
